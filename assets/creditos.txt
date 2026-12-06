@@ -1,0 +1,43 @@
+BASTIÓN: ANGOSTURA – EL ÚLTIMO PUENTE — Créditos de recursos
+
+Texturas y modelos de Poly Haven (polyhaven.com) — CC0
+Zombis y animaciones de Mixamo (Adobe)
+
+"Benelli M4 (Low-Poly) - (Game Ready) 4k HD, PBR" — ICEDICE — CC-BY-4.0
+"long tt 33" — Mr_R [???] — CC-BY-4.0
+"AK-47  - Game Ready Assault Rifle Weapon" — Billy Jackman — CC-BY-4.0
+"Joven Persona Animada, yo le llamo Joluin" — Gnomotario — CC-BY-4.0
+"Silent Hill Old bar" — Katydid — CC-BY-NC-4.0
+"Abandoned alley game ready" — Pasha — SKETCHFAB Standard
+"Haunted house" — TK Officials — CC-BY-4.0
+"Silent Hill 3 cathedral" — Katydid — CC-BY-4.0
+"Old Apartment Building" — jimbogies — CC-BY-4.0
+"Old Building [3D Scan]" — MrUnity — CC-BY-4.0
+"Realistic building" — Katydid — CC-BY-4.0
+"Abandoned factory" — Pasha — CC-BY-4.0
+"Toyota Hilux SR 2016" — David_Holiday — CC-BY-4.0
+"Toyota Hilux Revo Prerunner 2021" — Asadawut.Kaewma — CC-BY-4.0
+"2022 Toyota Hilux" — BHP3D — CC-BY-4.0
+"Toyota Land Cruiser 100 series" — mavogen1 — CC-BY-4.0
+"Toyota Land Cruiser 2016 شاص 76" — DR1KING100K — CC-BY-4.0
+"1976 Toyota Land Cruiser FJ40" — tonielpro520 — CC-BY-4.0
+"Toyota Land Cruiser" — Renafox — CC-BY-NC-4.0
+"2005 Toyota Corolla Luxel" — OUTPISTON — CC-BY-NC-SA-4.0
+"Toyota Corolla 2020" — ItsDiyor — CC-BY-4.0
+"Toyota Corolla (KE80)" — remtromol — CC-BY-4.0
+"Toyota Corolla Levin AE92 GT APEX Kouki" — Nix_Dektara — CC-BY-4.0
+"Chevrolet Spark" — Q.SARDOR — SKETCHFAB Standard
+"Fiat Uno Turbo I.E Mk2" — boitaloran — CC-BY-4.0
+"Peugeot J5 Minibus" — boitaloran — CC-BY-4.0
+"Dodjikvjik Minibus" — TCPI 1916 — CC-BY-4.0
+"Motorcycle" — Silas6 — CC-BY-4.0
+"S.I.A.M. - Spirit v1" — S.York-Designs — CC-BY-4.0
+"Mil Mi-17" — 42manako — CC-BY-4.0
+"AS332 Super Puma "old"" — Arthur C. Galuppo — CC-BY-4.0
+"1990 Cessna Citation, Texture Detailed, Exterior" — BlenderCommunityHead — CC-BY-4.0
+"Beechcraft Super King Air" — helijah — SKETCHFAB Standard
+
+Farmadetodo (edificio, interior y plaza): escenario de Dixondarioms/farmadetodo (generado por script en Blender).
+  Incluye modelos de Sketchfab (no usados en la escena del juego, ver res://farmadetodo/CREDITOS.txt):
+  "Tree Animate" de RandyGF (CC-BY-4.0), "Low Poly Vehicle Mini Pack" de Vladek y "AC - Honda Acty Ha3" de David & 3D.
+Personajes: Quaternius "Ultimate Modular Men" (CC0), combinados y repintados en tools/blender_personajes.py.
