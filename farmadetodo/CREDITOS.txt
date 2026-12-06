@@ -1,0 +1,27 @@
+CREDITOS DE MODELOS 3D - Escenario Farmadetodo
+==============================================
+
+El edificio, el interior, el estacionamiento, las palmeras y las texturas del escenario
+se generan por script (farmadetodo_generator.py).
+
+Modelos de terceros usados (descargados de Sketchfab):
+
+1. "Low Poly Vehicle Mini Pack" - Vladek (https://sketchfab.com/vladek27)
+   https://sketchfab.com/3d-models/low-poly-vehicle-mini-pack-ef3c9ca5bc6b45ea9d6e1464155c7ec6
+   Licencia: Sketchfab Standard (https://sketchfab.com/licenses)
+   Usado en: vehiculos/sedan_*, pickup_*, van_a_*, van_b_*
+
+2. "AC - Honda Acty Ha3 [FREE]" - David & 3D (https://sketchfab.com/DavidAnd3D)
+   https://sketchfab.com/3d-models/ac-honda-acty-ha3-free-58e7efac08a54a2b9a163bf194cb2a5c
+   Licencia: Sketchfab Standard (https://sketchfab.com/licenses)
+   Usado en: vehiculos/honda_acty (simplificado)
+
+3. "Tree Animate" - RandyGF (https://sketchfab.com/RandyGF)
+   https://sketchfab.com/3d-models/tree-animate-f0f9eb5e6c104bbb8e1f41c97019e6f2
+   Licencia: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+   Usado en: vegetacion/arbol_viento_1..3 (separado en 3 arboles, escalado)
+
+Notas de licencia:
+- CC-BY-4.0 exige dar credito al autor (por ejemplo en los creditos del juego).
+- Sketchfab Standard permite usar el modelo dentro de un proyecto/juego, pero no
+  redistribuir el archivo del modelo por separado como asset.

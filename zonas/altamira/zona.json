@@ -1,0 +1,3060 @@
+{
+ "id": "altamira",
+ "nombre": "Altamira / Chacao (Caracas)",
+ "celda_m": 252,
+ "extension_local": [
+  -1008.0,
+  -1008.0,
+  1008.0,
+  1008.0
+ ],
+ "z_origen_msnm": 876.94,
+ "celdas": [
+  {
+   "i": 0,
+   "j": 0,
+   "glb": "celdas/celda_0_0.glb",
+   "instancias": "celdas/celda_0_0.json",
+   "centro": [
+    -882.0,
+    1.449,
+    882.0
+   ],
+   "z_min": -23.35,
+   "z_max": 26.25,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 0,
+   "j": 1,
+   "glb": "celdas/celda_0_1.glb",
+   "instancias": "celdas/celda_0_1.json",
+   "centro": [
+    -882.0,
+    6.928,
+    630.0
+   ],
+   "z_min": -15.67,
+   "z_max": 29.53,
+   "capas": [
+    "Aceras",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 0,
+   "j": 2,
+   "glb": "celdas/celda_0_2.glb",
+   "instancias": "celdas/celda_0_2.json",
+   "centro": [
+    -882.0,
+    23.916,
+    378.0
+   ],
+   "z_min": -9.6,
+   "z_max": 57.44,
+   "capas": [
+    "Aceras",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 0,
+   "j": 3,
+   "glb": "celdas/celda_0_3.glb",
+   "instancias": "celdas/celda_0_3.json",
+   "centro": [
+    -882.0,
+    24.648,
+    126.0
+   ],
+   "z_min": 0.72,
+   "z_max": 48.57,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 0,
+   "j": 4,
+   "glb": "celdas/celda_0_4.glb",
+   "instancias": "celdas/celda_0_4.json",
+   "centro": [
+    -882.0,
+    22.718,
+    -126.0
+   ],
+   "z_min": 5.91,
+   "z_max": 39.53,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Detalles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_0_4.bin"
+  },
+  {
+   "i": 0,
+   "j": 5,
+   "glb": "celdas/celda_0_5.glb",
+   "instancias": "celdas/celda_0_5.json",
+   "centro": [
+    -882.0,
+    35.846,
+    -378.0
+   ],
+   "z_min": 15.62,
+   "z_max": 56.07,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Detalles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_0_5.bin"
+  },
+  {
+   "i": 0,
+   "j": 6,
+   "glb": "celdas/celda_0_6.glb",
+   "instancias": "celdas/celda_0_6.json",
+   "centro": [
+    -882.0,
+    45.215,
+    -630.0
+   ],
+   "z_min": 25.09,
+   "z_max": 65.34,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_0_6.bin"
+  },
+  {
+   "i": 0,
+   "j": 7,
+   "glb": "celdas/celda_0_7.glb",
+   "instancias": "celdas/celda_0_7.json",
+   "centro": [
+    -882.0,
+    57.84,
+    -882.0
+   ],
+   "z_min": 38.21,
+   "z_max": 77.47,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_0_7.bin"
+  },
+  {
+   "i": 1,
+   "j": 0,
+   "glb": "celdas/celda_1_0.glb",
+   "instancias": "celdas/celda_1_0.json",
+   "centro": [
+    -630.0,
+    -2.279,
+    882.0
+   ],
+   "z_min": -24.63,
+   "z_max": 20.07,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 1,
+   "j": 1,
+   "glb": "celdas/celda_1_1.glb",
+   "instancias": "celdas/celda_1_1.json",
+   "centro": [
+    -630.0,
+    12.647,
+    630.0
+   ],
+   "z_min": -14.65,
+   "z_max": 39.94,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 1,
+   "j": 2,
+   "glb": "celdas/celda_1_2.glb",
+   "instancias": "celdas/celda_1_2.json",
+   "centro": [
+    -630.0,
+    18.354,
+    378.0
+   ],
+   "z_min": -10.94,
+   "z_max": 47.65,
+   "capas": [
+    "Aceras",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 1,
+   "j": 3,
+   "glb": "celdas/celda_1_3.glb",
+   "instancias": "celdas/celda_1_3.json",
+   "centro": [
+    -630.0,
+    20.58,
+    126.0
+   ],
+   "z_min": -1.17,
+   "z_max": 42.33,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_1_3.bin"
+  },
+  {
+   "i": 1,
+   "j": 4,
+   "glb": "celdas/celda_1_4.glb",
+   "instancias": "celdas/celda_1_4.json",
+   "centro": [
+    -630.0,
+    25.046,
+    -126.0
+   ],
+   "z_min": 5.0,
+   "z_max": 45.09,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 1,
+   "j": 5,
+   "glb": "celdas/celda_1_5.glb",
+   "instancias": "celdas/celda_1_5.json",
+   "centro": [
+    -630.0,
+    36.558,
+    -378.0
+   ],
+   "z_min": 12.81,
+   "z_max": 60.31,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 1,
+   "j": 6,
+   "glb": "celdas/celda_1_6.glb",
+   "instancias": "celdas/celda_1_6.json",
+   "centro": [
+    -630.0,
+    48.081,
+    -630.0
+   ],
+   "z_min": 24.53,
+   "z_max": 71.64,
+   "capas": [
+    "Aceras",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 1,
+   "j": 7,
+   "glb": "celdas/celda_1_7.glb",
+   "instancias": "celdas/celda_1_7.json",
+   "centro": [
+    -630.0,
+    57.249,
+    -882.0
+   ],
+   "z_min": 33.12,
+   "z_max": 81.38,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 2,
+   "j": 0,
+   "glb": "celdas/celda_2_0.glb",
+   "instancias": "celdas/celda_2_0.json",
+   "centro": [
+    -378.0,
+    -19.61,
+    882.0
+   ],
+   "z_min": -27.34,
+   "z_max": -11.88,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_2_0.bin"
+  },
+  {
+   "i": 2,
+   "j": 1,
+   "glb": "celdas/celda_2_1.glb",
+   "instancias": "celdas/celda_2_1.json",
+   "centro": [
+    -378.0,
+    5.455,
+    630.0
+   ],
+   "z_min": -21.45,
+   "z_max": 32.36,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 2,
+   "j": 2,
+   "glb": "celdas/celda_2_2.glb",
+   "instancias": "celdas/celda_2_2.json",
+   "centro": [
+    -378.0,
+    13.845,
+    378.0
+   ],
+   "z_min": -10.57,
+   "z_max": 38.26,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_2_2.bin"
+  },
+  {
+   "i": 2,
+   "j": 3,
+   "glb": "celdas/celda_2_3.glb",
+   "instancias": "celdas/celda_2_3.json",
+   "centro": [
+    -378.0,
+    15.528,
+    126.0
+   ],
+   "z_min": -6.94,
+   "z_max": 37.99,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_2_3.bin"
+  },
+  {
+   "i": 2,
+   "j": 4,
+   "glb": "celdas/celda_2_4.glb",
+   "instancias": "celdas/celda_2_4.json",
+   "centro": [
+    -378.0,
+    31.113,
+    -126.0
+   ],
+   "z_min": 4.12,
+   "z_max": 58.11,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 2,
+   "j": 5,
+   "glb": "celdas/celda_2_5.glb",
+   "instancias": "celdas/celda_2_5.json",
+   "centro": [
+    -378.0,
+    31.929,
+    -378.0
+   ],
+   "z_min": 10.46,
+   "z_max": 53.4,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 2,
+   "j": 6,
+   "glb": "celdas/celda_2_6.glb",
+   "instancias": "celdas/celda_2_6.json",
+   "centro": [
+    -378.0,
+    36.116,
+    -630.0
+   ],
+   "z_min": 17.09,
+   "z_max": 55.14,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 2,
+   "j": 7,
+   "glb": "celdas/celda_2_7.glb",
+   "instancias": "celdas/celda_2_7.json",
+   "centro": [
+    -378.0,
+    49.318,
+    -882.0
+   ],
+   "z_min": 28.01,
+   "z_max": 70.63,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_2_7.bin"
+  },
+  {
+   "i": 3,
+   "j": 0,
+   "glb": "celdas/celda_3_0.glb",
+   "instancias": "celdas/celda_3_0.json",
+   "centro": [
+    -126.0,
+    -19.925,
+    882.0
+   ],
+   "z_min": -28.94,
+   "z_max": -10.91,
+   "capas": [
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_3_0.bin"
+  },
+  {
+   "i": 3,
+   "j": 1,
+   "glb": "celdas/celda_3_1.glb",
+   "instancias": "celdas/celda_3_1.json",
+   "centro": [
+    -126.0,
+    2.863,
+    630.0
+   ],
+   "z_min": -21.8,
+   "z_max": 27.53,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_3_1.bin"
+  },
+  {
+   "i": 3,
+   "j": 2,
+   "glb": "celdas/celda_3_2.glb",
+   "instancias": "celdas/celda_3_2.json",
+   "centro": [
+    -126.0,
+    20.509,
+    378.0
+   ],
+   "z_min": -12.97,
+   "z_max": 53.99,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 3,
+   "j": 3,
+   "glb": "celdas/celda_3_3.glb",
+   "instancias": "celdas/celda_3_3.json",
+   "centro": [
+    -126.0,
+    22.824,
+    126.0
+   ],
+   "z_min": -8.83,
+   "z_max": 54.48,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Detalles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_3_3.bin"
+  },
+  {
+   "i": 3,
+   "j": 4,
+   "glb": "celdas/celda_3_4.glb",
+   "instancias": "celdas/celda_3_4.json",
+   "centro": [
+    -126.0,
+    26.687,
+    -126.0
+   ],
+   "z_min": -0.6,
+   "z_max": 53.97,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Detalles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_3_4.bin"
+  },
+  {
+   "i": 3,
+   "j": 5,
+   "glb": "celdas/celda_3_5.glb",
+   "instancias": "celdas/celda_3_5.json",
+   "centro": [
+    -126.0,
+    29.195,
+    -378.0
+   ],
+   "z_min": 8.34,
+   "z_max": 50.05,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 3,
+   "j": 6,
+   "glb": "celdas/celda_3_6.glb",
+   "instancias": "celdas/celda_3_6.json",
+   "centro": [
+    -126.0,
+    36.131,
+    -630.0
+   ],
+   "z_min": 15.12,
+   "z_max": 57.14,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 3,
+   "j": 7,
+   "glb": "celdas/celda_3_7.glb",
+   "instancias": "celdas/celda_3_7.json",
+   "centro": [
+    -126.0,
+    47.032,
+    -882.0
+   ],
+   "z_min": 25.51,
+   "z_max": 68.56,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_3_7.bin"
+  },
+  {
+   "i": 4,
+   "j": 0,
+   "glb": "celdas/celda_4_0.glb",
+   "instancias": "celdas/celda_4_0.json",
+   "centro": [
+    126.0,
+    -22.598,
+    882.0
+   ],
+   "z_min": -32.37,
+   "z_max": -12.82,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Detalles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_4_0.bin"
+  },
+  {
+   "i": 4,
+   "j": 1,
+   "glb": "celdas/celda_4_1.glb",
+   "instancias": "celdas/celda_4_1.json",
+   "centro": [
+    126.0,
+    8.404,
+    630.0
+   ],
+   "z_min": -21.16,
+   "z_max": 37.97,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_4_1.bin"
+  },
+  {
+   "i": 4,
+   "j": 2,
+   "glb": "celdas/celda_4_2.glb",
+   "instancias": "celdas/celda_4_2.json",
+   "centro": [
+    126.0,
+    28.063,
+    378.0
+   ],
+   "z_min": -13.03,
+   "z_max": 69.15,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_4_2.bin"
+  },
+  {
+   "i": 4,
+   "j": 3,
+   "glb": "celdas/celda_4_3.glb",
+   "instancias": "celdas/celda_4_3.json",
+   "centro": [
+    126.0,
+    52.478,
+    126.0
+   ],
+   "z_min": -9.5,
+   "z_max": 114.46,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Detalles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_4_3.bin"
+  },
+  {
+   "i": 4,
+   "j": 4,
+   "glb": "celdas/celda_4_4.glb",
+   "instancias": "celdas/celda_4_4.json",
+   "centro": [
+    126.0,
+    22.794,
+    -126.0
+   ],
+   "z_min": -2.19,
+   "z_max": 47.77,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Detalles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_4_4.bin"
+  },
+  {
+   "i": 4,
+   "j": 5,
+   "glb": "celdas/celda_4_5.glb",
+   "instancias": "celdas/celda_4_5.json",
+   "centro": [
+    126.0,
+    30.66,
+    -378.0
+   ],
+   "z_min": 4.55,
+   "z_max": 56.77,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 4,
+   "j": 6,
+   "glb": "celdas/celda_4_6.glb",
+   "instancias": "celdas/celda_4_6.json",
+   "centro": [
+    126.0,
+    34.63,
+    -630.0
+   ],
+   "z_min": 12.63,
+   "z_max": 56.63,
+   "capas": [
+    "Aceras",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 4,
+   "j": 7,
+   "glb": "celdas/celda_4_7.glb",
+   "instancias": "celdas/celda_4_7.json",
+   "centro": [
+    126.0,
+    50.22,
+    -882.0
+   ],
+   "z_min": 24.73,
+   "z_max": 75.71,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 5,
+   "j": 0,
+   "glb": "celdas/celda_5_0.glb",
+   "instancias": "celdas/celda_5_0.json",
+   "centro": [
+    378.0,
+    -13.291,
+    882.0
+   ],
+   "z_min": -30.0,
+   "z_max": 3.41,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_5_0.bin"
+  },
+  {
+   "i": 5,
+   "j": 1,
+   "glb": "celdas/celda_5_1.glb",
+   "instancias": "celdas/celda_5_1.json",
+   "centro": [
+    378.0,
+    -13.908,
+    630.0
+   ],
+   "z_min": -20.65,
+   "z_max": -7.16,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_5_1.bin"
+  },
+  {
+   "i": 5,
+   "j": 2,
+   "glb": "celdas/celda_5_2.glb",
+   "instancias": "celdas/celda_5_2.json",
+   "centro": [
+    378.0,
+    -4.265,
+    378.0
+   ],
+   "z_min": -14.95,
+   "z_max": 6.42,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_5_2.bin"
+  },
+  {
+   "i": 5,
+   "j": 3,
+   "glb": "celdas/celda_5_3.glb",
+   "instancias": "celdas/celda_5_3.json",
+   "centro": [
+    378.0,
+    20.578,
+    126.0
+   ],
+   "z_min": -9.29,
+   "z_max": 50.45,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_5_3.bin"
+  },
+  {
+   "i": 5,
+   "j": 4,
+   "glb": "celdas/celda_5_4.glb",
+   "instancias": "celdas/celda_5_4.json",
+   "centro": [
+    378.0,
+    31.593,
+    -126.0
+   ],
+   "z_min": -4.48,
+   "z_max": 67.67,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 5,
+   "j": 5,
+   "glb": "celdas/celda_5_5.glb",
+   "instancias": "celdas/celda_5_5.json",
+   "centro": [
+    378.0,
+    39.524,
+    -378.0
+   ],
+   "z_min": 2.34,
+   "z_max": 76.7,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Detalles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 5,
+   "j": 6,
+   "glb": "celdas/celda_5_6.glb",
+   "instancias": "celdas/celda_5_6.json",
+   "centro": [
+    378.0,
+    49.021,
+    -630.0
+   ],
+   "z_min": 12.22,
+   "z_max": 85.83,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 5,
+   "j": 7,
+   "glb": "celdas/celda_5_7.glb",
+   "instancias": "celdas/celda_5_7.json",
+   "centro": [
+    378.0,
+    47.246,
+    -882.0
+   ],
+   "z_min": 27.12,
+   "z_max": 67.37,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 6,
+   "j": 0,
+   "glb": "celdas/celda_6_0.glb",
+   "instancias": "celdas/celda_6_0.json",
+   "centro": [
+    630.0,
+    -5.897,
+    882.0
+   ],
+   "z_min": -30.78,
+   "z_max": 18.99,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_6_0.bin"
+  },
+  {
+   "i": 6,
+   "j": 1,
+   "glb": "celdas/celda_6_1.glb",
+   "instancias": "celdas/celda_6_1.json",
+   "centro": [
+    630.0,
+    -15.863,
+    630.0
+   ],
+   "z_min": -21.99,
+   "z_max": -9.73,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_6_1.bin"
+  },
+  {
+   "i": 6,
+   "j": 2,
+   "glb": "celdas/celda_6_2.glb",
+   "instancias": "celdas/celda_6_2.json",
+   "centro": [
+    630.0,
+    -16.61,
+    378.0
+   ],
+   "z_min": -31.0,
+   "z_max": -2.22,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_6_2.bin"
+  },
+  {
+   "i": 6,
+   "j": 3,
+   "glb": "celdas/celda_6_3.glb",
+   "instancias": "celdas/celda_6_3.json",
+   "centro": [
+    630.0,
+    17.629,
+    126.0
+   ],
+   "z_min": -11.95,
+   "z_max": 47.21,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_6_3.bin"
+  },
+  {
+   "i": 6,
+   "j": 4,
+   "glb": "celdas/celda_6_4.glb",
+   "instancias": "celdas/celda_6_4.json",
+   "centro": [
+    630.0,
+    46.581,
+    -126.0
+   ],
+   "z_min": -6.1,
+   "z_max": 99.26,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Detalles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_6_4.bin"
+  },
+  {
+   "i": 6,
+   "j": 5,
+   "glb": "celdas/celda_6_5.glb",
+   "instancias": "celdas/celda_6_5.json",
+   "centro": [
+    630.0,
+    38.245,
+    -378.0
+   ],
+   "z_min": -0.69,
+   "z_max": 77.18,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 6,
+   "j": 6,
+   "glb": "celdas/celda_6_6.glb",
+   "instancias": "celdas/celda_6_6.json",
+   "centro": [
+    630.0,
+    49.505,
+    -630.0
+   ],
+   "z_min": 11.45,
+   "z_max": 87.56,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_6_6.bin"
+  },
+  {
+   "i": 6,
+   "j": 7,
+   "glb": "celdas/celda_6_7.glb",
+   "instancias": "celdas/celda_6_7.json",
+   "centro": [
+    630.0,
+    49.389,
+    -882.0
+   ],
+   "z_min": 23.73,
+   "z_max": 75.05,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 7,
+   "j": 0,
+   "glb": "celdas/celda_7_0.glb",
+   "instancias": "celdas/celda_7_0.json",
+   "centro": [
+    882.0,
+    -22.778,
+    882.0
+   ],
+   "z_min": -32.33,
+   "z_max": -13.23,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_7_0.bin"
+  },
+  {
+   "i": 7,
+   "j": 1,
+   "glb": "celdas/celda_7_1.glb",
+   "instancias": "celdas/celda_7_1.json",
+   "centro": [
+    882.0,
+    -19.215,
+    630.0
+   ],
+   "z_min": -27.68,
+   "z_max": -10.75,
+   "capas": [
+    "Areas",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_7_1.bin"
+  },
+  {
+   "i": 7,
+   "j": 2,
+   "glb": "celdas/celda_7_2.glb",
+   "instancias": "celdas/celda_7_2.json",
+   "centro": [
+    882.0,
+    -12.922,
+    378.0
+   ],
+   "z_min": -18.28,
+   "z_max": -7.56,
+   "capas": [
+    "Areas",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_7_2.bin"
+  },
+  {
+   "i": 7,
+   "j": 3,
+   "glb": "celdas/celda_7_3.glb",
+   "instancias": "celdas/celda_7_3.json",
+   "centro": [
+    882.0,
+    -0.873,
+    126.0
+   ],
+   "z_min": -10.97,
+   "z_max": 9.22,
+   "capas": [
+    "Areas",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_7_3.bin"
+  },
+  {
+   "i": 7,
+   "j": 4,
+   "glb": "celdas/celda_7_4.glb",
+   "instancias": "celdas/celda_7_4.json",
+   "centro": [
+    882.0,
+    16.586,
+    -126.0
+   ],
+   "z_min": -7.54,
+   "z_max": 40.71,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Senderos",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_7_4.bin"
+  },
+  {
+   "i": 7,
+   "j": 5,
+   "glb": "celdas/celda_7_5.glb",
+   "instancias": "celdas/celda_7_5.json",
+   "centro": [
+    882.0,
+    39.193,
+    -378.0
+   ],
+   "z_min": 1.47,
+   "z_max": 76.92,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ]
+  },
+  {
+   "i": 7,
+   "j": 6,
+   "glb": "celdas/celda_7_6.glb",
+   "instancias": "celdas/celda_7_6.json",
+   "centro": [
+    882.0,
+    48.397,
+    -630.0
+   ],
+   "z_min": 11.86,
+   "z_max": 84.93,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_7_6.bin"
+  },
+  {
+   "i": 7,
+   "j": 7,
+   "glb": "celdas/celda_7_7.glb",
+   "instancias": "celdas/celda_7_7.json",
+   "centro": [
+    882.0,
+    49.633,
+    -882.0
+   ],
+   "z_min": 23.23,
+   "z_max": 76.04,
+   "capas": [
+    "Aceras",
+    "Areas",
+    "Calles",
+    "Edificios",
+    "Terreno"
+   ],
+   "pasto": "celdas/pasto_7_7.bin"
+  }
+ ],
+ "camaras": {
+  "Cam_Plaza_Calle": {
+   "transform": [
+    0.9944,
+    0.0,
+    -0.1055,
+    0.1034,
+    -0.198,
+    0.9747,
+    -0.0209,
+    -0.9802,
+    -0.1969,
+    14.0,
+    -2.8166,
+    132.0
+   ],
+   "fov": 61.93
+  },
+  "Cam_Plaza_Fuente": {
+   "transform": [
+    0.6,
+    -0.0,
+    -0.8,
+    0.7364,
+    -0.3908,
+    0.5523,
+    -0.3127,
+    -0.9205,
+    -0.2345,
+    32.0,
+    1.0165,
+    24.0
+   ],
+   "fov": 61.93
+  },
+  "Cam_Plaza_Dron": {
+   "transform": [
+    0.8831,
+    0.0,
+    0.4692,
+    -0.4522,
+    0.266,
+    0.8513,
+    -0.1248,
+    -0.964,
+    0.2349,
+    -170.0,
+    110.0,
+    300.0
+   ],
+   "fov": 49.55
+  },
+  "Cam_Avila": {
+   "transform": [
+    0.9996,
+    0.0,
+    -0.0283,
+    0.0279,
+    -0.1565,
+    0.9873,
+    -0.0044,
+    -0.9877,
+    -0.1564,
+    150.0,
+    260.0,
+    1300.0
+   ],
+   "fov": 53.13
+  },
+  "Cam_Yo_Chacao": {
+   "transform": [
+    0.9996,
+    0.0,
+    -0.0278,
+    0.027,
+    -0.2367,
+    0.9712,
+    -0.0066,
+    -0.9716,
+    -0.2366,
+    3.9,
+    -5.0049,
+    86.2
+   ],
+   "fov": 53.13
+  },
+  "Cam_Hacia_Britanica": {
+   "transform": [
+    -0.9986,
+    0.0,
+    0.0535,
+    -0.0532,
+    -0.1065,
+    -0.9929,
+    0.0057,
+    -0.9943,
+    0.1064,
+    5.0,
+    -2.038,
+    104.0
+   ],
+   "fov": 57.22
+  },
+  "Cam_Caracas_Palace": {
+   "transform": [
+    -0.6346,
+    -0.0,
+    0.7729,
+    -0.7326,
+    -0.3186,
+    -0.6015,
+    0.2462,
+    -0.9479,
+    0.2022,
+    -15.0,
+    3.6884,
+    -40.0
+   ],
+   "fov": 61.93
+  },
+  "Cam_Suroeste": {
+   "transform": [
+    -0.3032,
+    0.0,
+    -0.9529,
+    0.9292,
+    -0.2216,
+    -0.2957,
+    -0.2112,
+    -0.9751,
+    0.0672,
+    30.0,
+    -2.2343,
+    115.0
+   ],
+   "fov": 61.93
+  },
+  "Cam_Metro": {
+   "transform": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0142,
+    0.9999,
+    0.0,
+    -0.9999,
+    0.0142,
+    4.0,
+    -2.0226,
+    103.5
+   ],
+   "fov": 67.38
+  },
+  "Cam_Plaza_Aerea": {
+   "transform": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3403,
+    0.9403,
+    0.0,
+    -0.9403,
+    0.3403,
+    0.0,
+    55.0,
+    140.0
+   ],
+   "fov": 53.13
+  },
+  "Cam_Plaza_Edificio": {
+   "transform": [
+    0.8716,
+    -0.0,
+    0.4903,
+    -0.479,
+    0.2129,
+    0.8516,
+    -0.1044,
+    -0.9771,
+    0.1856,
+    -45.0,
+    28.0,
+    75.0
+   ],
+   "fov": 53.13
+  }
+ },
+ "luces": {
+  "mediodia": {
+   "hora": "11:30",
+   "nubes": 0.35,
+   "exposicion": -1.3,
+   "bruma": 0.32,
+   "elevacion": 68.89,
+   "azimut": 126.89
+  },
+  "manana": {
+   "hora": "08:30",
+   "nubes": 0.3,
+   "exposicion": -0.7,
+   "bruma": 0.38,
+   "elevacion": 27.18,
+   "azimut": 98.33
+  },
+  "tarde": {
+   "hora": "17:55",
+   "nubes": 0.45,
+   "exposicion": 0.2,
+   "bruma": 0.42,
+   "elevacion": 9.87,
+   "azimut": 265.73
+  },
+  "nublado": {
+   "hora": "13:00",
+   "nubes": 0.85,
+   "exposicion": -0.2,
+   "bruma": 0.5,
+   "sol": 0.12,
+   "elevacion": 75.87,
+   "azimut": 204.19
+  }
+ },
+ "luz_inicial": "mediodia",
+ "pasto": {},
+ "plaza": {
+  "patron": "bandas_ladrillo",
+  "modulo_m": 6.0,
+  "banda_m": 0.65,
+  "nota": "Plaza Francia: losas de concreto beige con bandas de ladrillo rojo (fotos de 2016-2017)"
+ },
+ "satelite": {
+  "fondo": "satelite_fondo.jpg",
+  "fondo_extension": [
+   -14000,
+   -14000,
+   14000,
+   14000
+  ],
+  "ndvi": "ndvi_zona.png",
+  "zona_extension": [
+   -1008.0,
+   -1008.0,
+   1008.0,
+   1008.0
+  ]
+ },
+ "fondo": "fondo.glb",
+ "biblioteca": "biblioteca.glb",
+ "materiales_simples": {
+  "M_3XE_COV": {
+   "color": [
+    0.2275,
+    0.2275,
+    0.2275
+   ],
+   "rugosidad": 1.0,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_3XE_TIRES": {
+   "color": [
+    0.1686,
+    0.1686,
+    0.1686
+   ],
+   "rugosidad": 1.0,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Acera": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Agua": {
+   "color": [
+    0.02,
+    0.07,
+    0.07
+   ],
+   "rugosidad": 0.03,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Agua_Fuente": {
+   "color": [
+    0.05,
+    0.36,
+    0.4
+   ],
+   "rugosidad": 0.03,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Aire": {
+   "color": [
+    0.78,
+    0.77,
+    0.72
+   ],
+   "rugosidad": 0.5,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Antepecho": {
+   "color": [
+    0.9,
+    0.9,
+    0.88
+   ],
+   "rugosidad": 0.45,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Asfalto": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Avion": {
+   "color": [
+    0.82,
+    0.82,
+    0.8
+   ],
+   "rugosidad": 0.25,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Avion_Franja": {
+   "color": [
+    0.03,
+    0.1,
+    0.35
+   ],
+   "rugosidad": 0.3,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Azulejo": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.15,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Azulejo_Claro": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.12,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Bandera": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.8,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Bandera_Amarilla": {
+   "color": [
+    0.85,
+    0.7,
+    0.02
+   ],
+   "rugosidad": 0.8,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Bandera_Roja": {
+   "color": [
+    0.65,
+    0.03,
+    0.03
+   ],
+   "rugosidad": 0.8,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Bandera_Verde": {
+   "color": [
+    0.02,
+    0.35,
+    0.08
+   ],
+   "rugosidad": 0.8,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Brocal": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Cancha": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Cebra": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Cerca": {
+   "color": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "rugosidad": 0.55,
+   "metal": 0.7,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Chorro": {
+   "color": [
+    0.85,
+    0.92,
+    0.95
+   ],
+   "rugosidad": 0.1,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 0.75,
+   "transmision": 0.6,
+   "con_nodos": false
+  },
+  "M_Concreto_Claro": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Corazon": {
+   "color": [
+    0.72,
+    0.02,
+    0.03
+   ],
+   "rugosidad": 0.3,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Cortina_Agua": {
+   "color": [
+    0.85,
+    0.92,
+    0.95
+   ],
+   "rugosidad": 0.1,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.6,
+   "con_nodos": true
+  },
+  "M_Escalera": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Fachada_Beige": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Fachada_Casa": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Fachada_Ceramica": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Fachada_Comercial": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Fachada_Concreto": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Fachada_Friso": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Fachada_Gris": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Fachada_Ladrillo": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Flor_Amarilla": {
+   "color": [
+    0.88,
+    0.62,
+    0.03
+   ],
+   "rugosidad": 0.5,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Flor_Roja": {
+   "color": [
+    0.75,
+    0.04,
+    0.02
+   ],
+   "rugosidad": 0.5,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Fondo": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Franjas_Azul": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Franjas_Blanca": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Grama": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Helicoptero": {
+   "color": [
+    0.1,
+    0.12,
+    0.06
+   ],
+   "rugosidad": 0.55,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Hoja": {
+   "color": [
+    0.05,
+    0.2,
+    0.04
+   ],
+   "rugosidad": 0.45,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Lamina_Agua": {
+   "color": [
+    0.9,
+    0.95,
+    0.97
+   ],
+   "rugosidad": 0.05,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.4,
+   "con_nodos": true
+  },
+  "M_Letras": {
+   "color": [
+    0.86,
+    0.86,
+    0.84
+   ],
+   "rugosidad": 0.3,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Letrero": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.5,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Letrero_Azul": {
+   "color": [
+    0.06,
+    0.2,
+    0.52
+   ],
+   "rugosidad": 0.4,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Letrero_Rojo": {
+   "color": [
+    0.7,
+    0.03,
+    0.03
+   ],
+   "rugosidad": 0.4,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Losa_Blanca": {
+   "color": [
+    0.84,
+    0.84,
+    0.82
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Luminaria": {
+   "color": [
+    0.9,
+    0.85,
+    0.7
+   ],
+   "rugosidad": 0.2,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    0.75,
+    0.45
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Luz_Pista": {
+   "color": [
+    0.9,
+    0.9,
+    0.85
+   ],
+   "rugosidad": 0.1,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    0.95,
+    0.8
+   ],
+   "emision_fuerza": 3.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Luz_Rodaje": {
+   "color": [
+    0.05,
+    0.15,
+    0.7
+   ],
+   "rugosidad": 0.1,
+   "metal": 0.0,
+   "emision": [
+    0.1,
+    0.3,
+    1.0
+   ],
+   "emision_fuerza": 3.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Luz_Roja": {
+   "color": [
+    0.6,
+    0.02,
+    0.01
+   ],
+   "rugosidad": 0.2,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    0.05,
+    0.02
+   ],
+   "emision_fuerza": 1.5,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Luz_Umbral": {
+   "color": [
+    0.1,
+    0.6,
+    0.2
+   ],
+   "rugosidad": 0.1,
+   "metal": 0.0,
+   "emision": [
+    0.1,
+    1.0,
+    0.3
+   ],
+   "emision_fuerza": 3.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Luz_Verde": {
+   "color": [
+    0.02,
+    0.4,
+    0.15
+   ],
+   "rugosidad": 0.2,
+   "metal": 0.0,
+   "emision": [
+    0.05,
+    1.0,
+    0.4
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Manga": {
+   "color": [
+    0.85,
+    0.22,
+    0.02
+   ],
+   "rugosidad": 0.7,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Marco": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "rugosidad": 0.35,
+   "metal": 1.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Metal_Galvanizado": {
+   "color": [
+    0.55,
+    0.56,
+    0.57
+   ],
+   "rugosidad": 0.45,
+   "metal": 1.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Metal_Oscuro": {
+   "color": [
+    0.04,
+    0.045,
+    0.05
+   ],
+   "rugosidad": 0.5,
+   "metal": 0.6,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Metro_Boca": {
+   "color": [
+    0.012,
+    0.012,
+    0.014
+   ],
+   "rugosidad": 0.8,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Monumento": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Muro": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Muro_Blanco": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Muro_Cortina": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Pasto": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Piedra_Fuente": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.35,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Pintura_Verde": {
+   "color": [
+    0.03,
+    0.3,
+    0.2
+   ],
+   "rugosidad": 0.35,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Placa": {
+   "color": [
+    0.22,
+    0.14,
+    0.07
+   ],
+   "rugosidad": 0.4,
+   "metal": 0.85,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Plaza": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Reja": {
+   "color": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "rugosidad": 0.55,
+   "metal": 0.7,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Relieve": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Santamaria": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Sendero": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Seto": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Tanque": {
+   "color": [
+    0.02,
+    0.02,
+    0.022
+   ],
+   "rugosidad": 0.45,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": false
+  },
+  "M_Techo": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Techo_Concreto": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Terreno": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Tierra_Jardin": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Vidrio": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Vidrio_Local": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Vidrio_Oficina": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  },
+  "M_Zinc": {
+   "color": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "rugosidad": 0.6,
+   "metal": 0.0,
+   "emision": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emision_fuerza": 0.0,
+   "alfa": 1.0,
+   "transmision": 0.0,
+   "con_nodos": true
+  }
+ },
+ "creditos": [
+  "© OpenStreetMap contributors (ODbL)",
+  "Copernicus DEM GLO-30 © DLR e.V. y Airbus",
+  "Contiene datos modificados de Copernicus Sentinel 2024 (ESA), procesados con Earth Search (Element 84)",
+  "Texturas y modelos CC0 de Poly Haven",
+  "Modelos de Sketchfab: ver docs/creditos_modelos.md"
+ ]
+}
