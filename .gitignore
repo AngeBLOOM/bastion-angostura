@@ -1,0 +1,38 @@
+.godot/
+capturas/
+
+# Respaldos y temporales
+*.blend1
+__pycache__/
+*.pyc
+renders/*.txt
+
+# Notas locales para Claude (rutas de esta PC)
+CLAUDE.md
+
+# ---------------------------------------------------------------------------
+# Modelos que se pueden usar dentro del juego pero NO redistribuir como
+# archivos sueltos. El .exe de la Release los trae por dentro; para abrir el
+# proyecto completo hay que bajarlos aparte (ver README, "Recursos que faltan").
+# ---------------------------------------------------------------------------
+
+# Licencia Sketchfab Standard
+assets/caracas/miranda*
+assets/caracas/poliedro*
+assets/lugares/callejon*
+assets/vehiculos/avion_king_air*
+assets/vehiculos/chevrolet_spark*
+assets/zombis/zombie_obrero*
+farmadetodo/vehiculos/
+# Biblioteca de las zonas reales (incluye el King Air y el Chevrolet Spark)
+zonas/*/biblioteca*
+
+# Mixamo (Adobe): personajes y animaciones
+assets/heroes/maniqui*
+assets/zombis/animaciones/
+assets/zombis/zombie_calabaza*
+assets/zombis/zombie_chica*
+assets/zombis/zombie_esqueleto*
+assets/zombis/zombie_exploradora*
+assets/zombis/zombie_guerra*
+assets/zombis/zz_bruto_parasito*
